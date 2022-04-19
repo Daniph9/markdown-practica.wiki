@@ -19,7 +19,7 @@ _Texto en italica_
 - Elemento de lista 2
 - Elemento de lista 3
 
-##Tablas
+## Tablas
 
 | cabecera | columna 1 | columna 2 |
 | -------- | --------- | --------- |
