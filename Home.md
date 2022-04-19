@@ -1,4 +1,4 @@
-% Daniel Peinado Hernandez
+Daniel Peinado Hernandez
 
 # Encabezado 1
 
